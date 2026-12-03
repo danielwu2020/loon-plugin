@@ -1,0 +1,8 @@
+#!name=Google 送中检测
+#!desc=Google / YouTube 节点送中检测
+#!tag=节点检测
+#!homepage=https://github.com/danielwu2020/loon-plugin
+#!loon_version=3.5.1(983)
+
+[Script]
+generic then script("https://raw.githubusercontent.com/danielwu2020/loon-plugin/main/GoogleCNCheck.js") with tag="Google 送中检测", img_url="globe.asia.australia.system", timeout=20
